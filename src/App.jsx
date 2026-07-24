@@ -29,7 +29,7 @@ export default function App() {
   return (
     <main className="app">
       <header>
-        <h1>Meus Hábitos</h1>
+        <h1>Meus Hábitos  (-1000 de Aura para Let)</h1>
         <p className="sub">Hoje: {hoje} · {completionRate(habits, hoje)}% concluído</p>
       </header>
 
